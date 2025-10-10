@@ -1,0 +1,334 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+METHOD:REQUEST
+PRODID:-//ddaysoftware.com//NONSGML DDay.iCal 1.0//EN
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Frisco Lone Star\n
+DTEND:20251213T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20251213T003000Z
+LOCATION:Home - Central HS Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Frisco Lone Star - Soccer (F) - Varsity
+UID:b4576286-2e12-4fc3-b0f2-c5f796c1f024
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Hebron High School Hebron\n
+DTEND:20251217T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20251217T003000Z
+LOCATION:Away - Hebron High School
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Hebron High School Hebron - Soccer (F) - V
+ arsity
+UID:44b308bc-40c5-4aec-89dd-66ad65406aec
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Argyle High School Argyle\n
+DTEND:20251219T233000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20251219T223000Z
+LOCATION:Away - Argyle High School
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Argyle High School Argyle - Soccer (F) - V
+ arsity
+UID:e419f31c-08ad-437c-92b0-d91a7fd69ad9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. MIdlothian Heritage\n
+DTEND:20251230T193000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20251230T183000Z
+LOCATION:Away - Midlothian Heritage High School
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs MIdlothian Heritage - Soccer (F) - Varsity
+UID:6cd545db-f0e1-4061-b1ff-03da8fc50313
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. HSSA\n
+DTEND:20260101T163000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260101T153000Z
+LOCATION:Away - Richland High School
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs HSSA - Soccer (F) - Varsity
+UID:6ad5d262-1b1c-4331-9cb9-d49e4f8bfdb2
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Odessa Permian\n
+DTEND:20260102T163000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260102T153000Z
+LOCATION:Away - Richland High School
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Odessa Permian - Soccer (F) - Varsity
+UID:33cbf77d-bdc4-4733-9572-891b6fe15be1
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Lake Ridge High School Lady Eagles\n
+DTEND:20260103T000000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260102T230000Z
+LOCATION:Away - Richland High School
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Lake Ridge High School Lady Eagles - Socce
+ r (F) - Varsity
+UID:cef9176e-fb8e-4f37-8dd3-eeb07dadd63f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Royals Winter Blast Semifinals\n\nSpecial Note: TBD\n
+DTEND:20260103T163000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260103T153000Z
+LOCATION:Away - Birdville Fine Arts/Athletic Complex
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Royals Winter Blast Semifinals - Soccer (F
+ ) - Varsity
+UID:9f67d55c-0cf6-46b7-b77b-0aa153222d6c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Royal Winter Blast Finals\n\nSpecial Note: TBD\n
+DTEND:20260103T210000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260103T200000Z
+LOCATION:Away - Richland High School
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Royal Winter Blast Finals - Soccer (F) - V
+ arsity
+UID:739d36be-d8a3-4eb6-9bda-660f5609b45e
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Timber Creek \n
+DTEND:20260107T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260107T003000Z
+LOCATION:Away - Timber Creek HS
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Timber Creek  - Soccer (F) - Varsity
+UID:54f52ca6-551f-4805-abd4-d26adaf38172
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Odessa Permian\n
+DTEND:20260108T204500Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260108T194500Z
+LOCATION:Away - Pennington Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Odessa Permian - Soccer (F) - Varsity
+UID:c72be326-32ac-4f01-9584-37346d09ff22
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. South Grand Prairie\n
+DTEND:20260109T204500Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260109T194500Z
+LOCATION:Away - Pennington Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs South Grand Prairie - Soccer (F) - Varsity
+UID:ab493e09-cdec-4f9b-add0-a66963d87ac0
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Trinity\n
+DTEND:20260114T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260114T003000Z
+LOCATION:Home - Central HS Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Trinity - Soccer (F) - Varsity
+UID:609c9676-f1a3-4e1e-b9a6-a4cd23cb23a4
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Keller\n
+DTEND:20260121T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260121T003000Z
+LOCATION:Away - Keller HS
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Keller - Soccer (F) - Varsity
+UID:b864c129-1624-4cd2-9f8c-cef820988d05
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Eaton\n\nSpecial Note: Senior Night\n
+DTEND:20260124T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260124T003000Z
+LOCATION:Home - Central HS Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Eaton - Soccer (F) - Varsity
+UID:85c963f7-aa2e-422e-9ce3-4a072e2dbca9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Northwest\n
+DTEND:20260128T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260128T003000Z
+LOCATION:Home - Central HS Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Northwest - Soccer (F) - Varsity
+UID:e3198de8-0118-46fa-bc8b-8aed76738c81
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. LD Bell\n
+DTEND:20260131T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260131T003000Z
+LOCATION:Home - Central HS Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs LD Bell - Soccer (F) - Varsity
+UID:1522c4c7-cb27-4899-b0c3-c790b2ef1f86
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Southlake\n
+DTEND:20260207T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260207T003000Z
+LOCATION:Home - Central HS Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Southlake - Soccer (F) - Varsity
+UID:2f60cce8-a43e-4abc-8826-cc8827c3a622
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Byron Nelson\n
+DTEND:20260211T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260211T003000Z
+LOCATION:Home - Central HS Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Byron Nelson - Soccer (F) - Varsity
+UID:17174dd2-fc90-4801-b500-1ece45c11119
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Trinity\n
+DTEND:20260214T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260214T003000Z
+LOCATION:Away - Pennington Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Trinity - Soccer (F) - Varsity
+UID:a6039825-a1d3-43f8-a201-4f80e0518795
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Timber Creek\n
+DTEND:20260218T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260218T003000Z
+LOCATION:Home - Central HS Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Timber Creek - Soccer (F) - Varsity
+UID:ecc6083f-630a-4630-b1e5-c38761a4c3a2
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Keller\n\nSpecial Note: Teacher Appreciation Night\n
+DTEND:20260221T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260221T003000Z
+LOCATION:Home - Central HS Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Keller - Soccer (F) - Varsity
+UID:720b0c57-94ad-4035-8fe9-946b5df35746
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Eaton\n
+DTEND:20260225T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260225T003000Z
+LOCATION:Away - Worthington Middle School
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Eaton - Soccer (F) - Varsity
+UID:08ceefd4-f1a1-4501-a831-2f0ef9da7179
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Northwest\n
+DTEND:20260228T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260228T003000Z
+LOCATION:Away - Northwest HS
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Northwest - Soccer (F) - Varsity
+UID:fffb6010-4e89-4660-8963-cc277a1b23eb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. LD Bell\n
+DTEND:20260304T023000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260304T003000Z
+LOCATION:Away - Pennington Field
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs LD Bell - Soccer (F) - Varsity
+UID:7293c0ac-0ed9-46a9-bd02-29499ccf46ae
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Southlake \n
+DTEND:20260311T013000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260310T233000Z
+LOCATION:Away - Dragon Stadium
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Southlake  - Soccer (F) - Varsity
+UID:a9cbd355-0664-4607-ae5a-6c714dfdc5b5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Central High School - Soccer (F) - Varsity - Central Lady Charg
+ ers\nvs. Byron Nelson\n
+DTEND:20260314T013000Z
+DTSTAMP:20251010T222632Z
+DTSTART:20260313T233000Z
+LOCATION:Away - Byron Nelson High School
+ORGANIZER:mailto:noreply@rankone.com
+SEQUENCE:0
+SUMMARY:Central Lady Chargers vs Byron Nelson - Soccer (F) - Varsity
+UID:464adbf0-e422-4df8-830e-68c8c8b6e557
+END:VEVENT
+END:VCALENDAR
